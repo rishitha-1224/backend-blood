@@ -1,0 +1,53 @@
+# Python Environment & Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+myenv/
+bin/
+lib/
+include/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.backup
+.env.local
+.env.*.local
+
+# Pytest / Coverage / Caches
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Database binaries, runtime data & local dumps
+pgsql/
+embedded-postgres-*.tgz
+pgsql_binaries.*
+*.sql
+*.db
+*.sqlite
+blood_mngmnt_test
+
+# Log files
+*.log
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
