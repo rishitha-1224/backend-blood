@@ -327,7 +327,16 @@ def register_remaining_routers() -> None:
         )
     except ImportError:
         pass
-   
+
+    try:
+        from app.api.v1 import matching
+        app.include_router(
+            matching.router,
+            prefix=f"{settings.API_V1_STR}/matching",
+            tags=["Intelligent Blood Matching"],
+        )
+    except ImportError:
+        pass
 
 
 register_remaining_routers()
